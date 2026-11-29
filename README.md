@@ -1,6 +1,6 @@
 ## Group 1 (BSIT- 1211)
+Leader:Jushley
 Members:
--Jushley
 -Gian
 -Jared
 -king lorence
