@@ -87,5 +87,5 @@ The Banker's Algorithm Simulator window will appear.
 
 ## Input Validation
 
-The simulator checks the user's inputs to ensure that valid values are entered before running the algorithm. It does not accept blank fields, negative numbers, or non-numeric values. The system also requires at least one process and one resource type, with a maximum limit of 20 processes and 10 resource types. Additionally, the allocation of a process must not exceed its maximum demand, and the total allocated resources must not exceed the total system resources.
+The simulator checks the user's inputs to ensure that valid values are entered before running the algorithm. It does not accept blank fields, negative numbers, or non-numeric values. The system also requires at least one process and one resource type, with a maximum limit of 10 processes and 5 resource types. Additionally, the allocation of a process must not exceed its maximum demand, and the total allocated resources must not exceed the total system resources.
 
