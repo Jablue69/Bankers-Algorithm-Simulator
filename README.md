@@ -6,6 +6,8 @@ Members:
 -king lorence
 
 # Banker's Algorithm Simulator
+<img width="1063" height="851" alt="{4EFA9FE6-8B85-45C0-A6C6-9FF6B2598D72}" src="https://github.com/user-attachments/assets/66d3ea64-bb35-40cf-b525-ba7c0600f786" />
+
 
 ## Project Description
 
