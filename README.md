@@ -34,22 +34,7 @@ To demonstrate, through an interactive graphical application, how the Banker's A
 - Python 3.8+
 - Tkinter / ttk (standard library GUI toolkit)
 
-## Repository Structure
 
-```
-Bankers Algo for Github/
-├── PTcodeWUI.py             source code (algorithm + Tkinter GUI)
-├── tests/
-│   └── test_algorithm.py    unit tests for the algorithm functions
-├── docs/
-│   ├── USER_GUIDE.md        execution steps, inputs, output interpretation
-│   ├── TEST_CASES.md        10 test cases with tables and screenshots
-│   └── screenshots/         one screenshot per test case
-├── requirements.txt
-├── README.md
-├── LICENSE
-└── .gitignore
-```
 
 ## How to Run
 
@@ -70,10 +55,6 @@ To run the unit tests:
 python -m unittest discover -s tests -v
 ```
 
-## Documentation
-
-- [User Guide](docs/USER_GUIDE.md)
-- [Test Cases](docs/TEST_CASES.md)
 
 ## Input Validation
 
