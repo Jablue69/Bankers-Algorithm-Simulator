@@ -64,13 +64,13 @@ The system is considered safe if all processes can finish in some order. Otherwi
 Clone the repository to your local machine using:
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/Jablue69/Bankers-Algorithm-Simulator.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd your-repository-name
+cd Bankers-Algorithm-Simulator
 ```
 
 ### 3. Run the Application
