@@ -1,91 +1,84 @@
 ## Group 1 (BSIT- 1211)
-Leader:Jushley
+Leader: Jushley
 Members:
--Gian
--Jared
--king lorence
+- Gian
+- Jared
+- King Lorence
 
 # Banker's Algorithm Simulator
-<img width="1063" height="851" alt="{4EFA9FE6-8B85-45C0-A6C6-9FF6B2598D72}" src="https://github.com/user-attachments/assets/66d3ea64-bb35-40cf-b525-ba7c0600f786" />
 
+<img width="1063" height="851" alt="Banker's Algorithm Simulator" src="https://github.com/user-attachments/assets/66d3ea64-bb35-40cf-b525-ba7c0600f786" />
 
 ## Project Description
 
-The Banker's Algorithm Simulator is a Python-based desktop application developed using Tkinter. It demonstrates the Banker's Algorithm, a deadlock avoidance algorithm used in operating systems to determine whether a system is in a safe or unsafe state. The simulator allows users to enter the number of processes, resource types, total system resources, maximum resource demands, and current resource allocations. It then calculates the Need Matrix and Available Vector and performs a safety check to determine whether all processes can complete successfully.
+The Banker's Algorithm Simulator is a Python desktop application built with Tkinter. It demonstrates the Banker's Algorithm, a deadlock avoidance algorithm used in operating systems to decide whether a system is in a safe or unsafe state. The user enters the number of processes, the number of resource types, the total instances of each resource, and the Max and Allocation matrices. The program computes the Need Matrix and the Available Vector, then runs the safety algorithm and shows every step.
 
 ## Project Objective
 
-The main objective of this project is to demonstrate how the Banker's Algorithm works in operating systems through an interactive graphical application. It helps users understand resource allocation, deadlock avoidance, Need Matrix computation, Available Vector calculation, and safe state detection.
+To demonstrate, through an interactive graphical application, how the Banker's Algorithm handles resource allocation, Need Matrix computation, Available Vector calculation, safe-state detection and deadlock avoidance.
 
 ## Features
 
-System Configuration – Allows users to specify the number of processes and resource types.
-
-Dynamic Matrix Generation – Automatically generates the Max Matrix and Allocation Matrix based on the user's configuration.
-
-Need Matrix Calculation – Calculates the remaining resources needed by each process.
-
-Available Vector Calculation – Determines the resources currently available in the system.
-
-Safety Algorithm – Checks whether the system is in a safe or unsafe state.
-
-Safe Sequence Detection – Displays a valid sequence of processes when the system is safe.
-
-Input Validation – Prevents invalid entries such as blank values, negative numbers, and non-numeric inputs.
-
-Reset Function – Clears the entered values and simulation results.
-
- User-Friendly Interface – Provides a graphical interface with tables and simulation results.
+- **System Configuration** - choose the number of processes and resource types.
+- **Dynamic Matrix Generation** - Max and Allocation input tables are generated from the configuration.
+- **Need Matrix Calculation** - Need = Max - Allocation.
+- **Available Vector Calculation** - Available = Total - sum of Allocation.
+- **Work Comparisons** - every Need <= Work check is listed, including the failed ones.
+- **Safety Algorithm** - step-by-step trace (Work, New Work, Finish) of the safety check.
+- **Safe Sequence Detection** - shows a valid execution order when the system is safe, or the unfinished processes when it is not.
+- **Input Validation** - rejects blank, negative, non-numeric and decimal values, Allocation greater than Max, and over-allocation of a resource.
+- **Reset Function** - clears all values and results.
 
 ## Technologies Used
 
--Python – Main programming language used for the application.
+- Python 3.8+
+- Tkinter / ttk (standard library GUI toolkit)
 
--Tkinter – Used to create the graphical user interface.
+## Repository Structure
 
--ttk (Themed Tkinter Widgets) – Used for tables, frames, labels, and input fields.
+```
+Bankers Algo for Github/
+├── PTcodeWUI.py             source code (algorithm + Tkinter GUI)
+├── tests/
+│   └── test_algorithm.py    unit tests for the algorithm functions
+├── docs/
+│   ├── USER_GUIDE.md        execution steps, inputs, output interpretation
+│   ├── TEST_CASES.md        10 test cases with tables and screenshots
+│   └── screenshots/         one screenshot per test case
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 
--System Requirements
+## How to Run
 
--Python 3.x
+1. Install Python 3.8 or newer (Tkinter must be included).
+2. Clone or download this repository.
+3. Open a terminal in the project folder.
+4. Run:
 
--Tkinter
+```
+python PTcodeWUI.py
+```
 
--A computer running Windows, macOS, or Linux with Python support.
+On macOS/Linux use `python3 PTcodeWUI.py`.
 
-## How to Run the Program
+To run the unit tests:
 
-1. Make sure Python 3 is installed on your computer.
+```
+python -m unittest discover -s tests -v
+```
 
-2. Download or clone this repository.
+## Documentation
 
-3. Open the project folder.
-
-4. Run the following command in your terminal:
-
-python bankers_algorithm.py
-
-The Banker's Algorithm Simulator window will appear.
-
-## How to Use the Simulator
-
-1. Enter the number of processes and resource types.
-
-2. Click Generate Tables to create the required input fields.
-
-3. Enter the total number of instances for each resource type.
-
-4. Fill in the values in the Max Matrix and Allocation Matrix.
-
-5. Click Run Simulation to execute the Banker's Algorithm.
-
-6. Review the Need Matrix, Available Vector, and Safety Check results.
-
-7. Check the final system status to determine whether the system is safe or unsafe.
-
-8. Click Reset to clear the values and start a new simulation.
+- [User Guide](docs/USER_GUIDE.md)
+- [Test Cases](docs/TEST_CASES.md)
 
 ## Input Validation
 
-The simulator checks the user's inputs to ensure that valid values are entered before running the algorithm. It does not accept blank fields, negative numbers, or non-numeric values. The system also requires at least one process and one resource type, with a maximum limit of 10 processes and 5 resource types. Additionally, the allocation of a process must not exceed its maximum demand, and the total allocated resources must not exceed the total system resources.
+The simulator does not accept blank fields, negative numbers, or non-numeric values. At least 1 process and 1 resource type are required, with a maximum of 20 processes and 10 resource types. The allocation of a process must not exceed its maximum demand, and the total allocated instances of a resource must not exceed the total instances of that resource.
 
+## License
+
+MIT License - see [LICENSE](LICENSE).
