@@ -453,9 +453,9 @@ class BankersSimulator:
                     "Please enter at least 1 process and 1 resource type."
                 )
 
-            if p > 20 or r > 10:
+            if p > 10 or r > 5:
                 raise ValueError(
-                    "Maximum limit: 20 processes and 10 resource types."
+                    "Maximum limit: 10 processes and 5 resource types."
                 )
 
         except ValueError as error:
