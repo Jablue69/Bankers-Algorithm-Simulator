@@ -1,0 +1,4 @@
+No third-party packages are required.
+
+Python 3.8+ with Tkinter (included with the python.org installer on Windows and macOS;
+on Ubuntu/Debian install it with: sudo apt install python3-tk)
