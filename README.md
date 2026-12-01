@@ -59,18 +59,16 @@ The system is considered safe if all processes can finish in some order. Otherwi
 
 ## Getting Started
 
-### 1. Clone the Repository
+1. Install Python 3.8 or newer (Tkinter must be included).
+2. Clone or download this repository.
+3. Open a terminal in the project folder.
+4. Run:
 
-Clone the repository to your local machine using:
-
-```bash
-git clone https://github.com/Jablue69/Bankers-Algorithm-Simulator.git
+```
+python PTcodeWUI.py
 ```
 
-### 2. Navigate to the Project Folder
-
-```bash
-cd Bankers-Algorithm-Simulator
+On macOS/Linux use `python3 PTcodeWUI.py`.
 ```
 
 ### 3. Run the Application
